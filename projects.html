@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Meetmuigai — Services Page">
+  <meta name="author" content="Meetmuigai">
+  <title>Services — Meetmuigai</title>
+
+  <!-- Favicon -->
+  <link rel="icon" href="1000007499.jpg" type="image/x-icon">
+
+  <!-- External stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+
+  <style>
+    :root{
+      --bg:#ecece9;
+      --text:#111827;
+      --muted:#2061e5;
+      --accent:#4586c6;
+      --card:#bb6b6b;
+      --radius:12px;
+    }
+
+    body{
+      margin:0;
+      font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+      background:var(--bg);
+      color:var(--text);
+      line-height:1.5;
+    }
+
+    header{
+      background:var(--card);
+      box-shadow:0 2px 6px rgba(0,0,0,.05);
+      padding:1rem 2rem;
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+    }
+
+    .logo-image{
+      border-radius:50%;
+      object-fit:cover;
+    }
+
+    nav ul{
+      list-style:none;
+      margin:0;
+      padding:0;
+      display:flex;
+      gap:1rem;
+    }
+
+    nav a{
+      text-decoration:none;
+      color:var(--text);
+      font-weight:600;
+    }
+
+    nav a:hover{
+      color:var(--accent);
+    }
+
+    .hero{
+      display:flex;
+      flex-direction:column;
+      align-items:center;
+      justify-content:center;
+      text-align:center;
+      padding:4rem 2rem;
+      background:linear-gradient(180deg,#e9f1ff,#ffffff);
+    }
+
+    .hero h1{
+      font-size:2rem;
+      margin-bottom:.5rem;
+    }
+
+    .hero p{
+      color:var(--muted);
+      max-width:500px;
+    }
+
+    .services{
+      display:grid;
+      gap:2rem;
+      grid-template-columns:1fr;
+      max-width:1000px;
+      margin:3rem auto;
+      padding:0 1rem;
+    }
+
+    .service-card{
+      background:#fff;
+      padding:2rem;
+      border-radius:var(--radius);
+      box-shadow:0 2px 6px rgba(0,0,0,0.1);
+      transition:transform 0.2s ease,box-shadow 0.2s ease;
+    }
+
+    .service-card:hover{
+      transform:translateY(-6px);
+      box-shadow:0 6px 15px rgba(0,0,0,0.15);
+    }
+
+    .service-card h2{
+      margin-bottom:1rem;
+      color:var(--accent);
+    }
+
+    .service-card p{
+      font-size:1rem;
+      color:#444;
+    }
+
+    footer{
+      background:var(--card);
+      padding:1.5rem;
+      text-align:center;
+      font-size:.9rem;
+      color:var(--muted);
+      margin-top:2rem;
+      border-top:1px solid #e5e7eb;
+    }
+
+    @media(min-width:768px){
+      .hero{padding:6rem 2rem}
+      .hero h1{font-size:2.5rem}
+      .services{grid-template-columns:repeat(3,1fr)}
+    }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="logo">
+      <img src="2meetmuigai (2).png" alt="Meetmuigai Logo" class="logo-image" width="80" height="80">
+    </div>
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="home.html">Home</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="services.html">Services</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <main>
+    <section id="services" class="hero">
+      <h1>Our Services</h1>
+      <p>"Providing digital solutions to help your business grow and stand out."</p>
+    </section>
+
+    <!-- Services List -->
+    <section class="services">
+      <div class="service-card">
+        <h2>🌐 Web Design</h2>
+        <p>Modern, responsive, and user-friendly website designs that match your brand.</p>
+      </div>
+      <div class="service-card">
+        <h2>💻 Web Development</h2>
+        <p>Custom-built websites with clean code, teusing wordpress, performance optimization, and full functionality.</p>
+      </div>
+      <div class="service-card">
+        <h2>🎨 Graphic Design</h2>
+        <p>Logos, posters, and branding materials tailored to create a unique identity.</p>
+      </div>
+      <div class="service-card">
+        <h2>📱 Digital Marketing</h2>
+        <p>Social media strategies, SEO, and content that connects you with your audience.</p>
+      </div>
+      <div class="service-card">
+        <h2>⚡ UI/UX Design</h2>
+        <p>Interactive and visually appealing interfaces that enhance user experiences.</p>
+      </div>
+      <div class="service-card">
+        <h2>🔒 Website Maintenance</h2>
+        <p>Regular updates, security checks, and backups to keep your site running smoothly.</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Meetmuigai. All rights reserved.</p>
+  </footer>
+</body>
+</html>
